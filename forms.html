@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="assets/css/mystyle.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Student Registration</h2>
+        <p>Please fill in your details below</p>
+        <form>
+            <div class="form-group">
+                <label for="Full Name">Full name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+                <label for="Email">Email</label>
+                <input type="Email" placeholder="Enter Email" required>
+            </div>
+            <div class="form-group">
+                <label for="Phone Number">Phone number</label>
+                <input type="text" placeholder="Enterphone number" required>
+            </div>
+            <div class="form-group">
+                <label for="Date of birth">Date of birth</label>
+                <input type="date" required>
+            </div>
+            <div class="form-group">
+                <label for="">male</label>
+                <input type="radio" required name="gender">
+                <label for="">Females</label>
+                <input type="radio" required name="gender">
+                <label for="">Other</label>
+                <input type="radio" required name="gender">
+            </div>
+            <div class="form-group">
+                <label for="">Courses</label>
+                <select required>
+                    <option value=">--Select Courses-->"></option>
+                    <option>Web development</option>
+                    <Option>Cyber-security</Option>
+                    <Option>Data science</Option>
+                    <Option>Reactjs</Option>
+                </select>
+            </div>
+            <button class="btn">Register Student</button>
+        </form>
+    </div>
+</body>
+</html>

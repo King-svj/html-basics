@@ -1,0 +1,31 @@
+.fruits{
+    background-color: rgb(231, 131, 8);
+    border: 2px solid black;
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    color: white;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.car{
+    background-color: aqua;
+    border: 2px solid darkblue;
+    padding: 20px;
+    margin: 15px;
+    text-align: justify;
+    color: black;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+}
+#comp{
+    background-color: aqua;
+    border: 2px solid darkblue;
+    padding: 20px;
+    margin: 15px;
+    text-align: justify;
+    color: black;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+}
